@@ -1,0 +1,14 @@
+Assignment 6 - submission notes
+
+Repository: https://github.com/KarimNasser11/qa-utils-broken (public, full history on main and on the branch).
+Pull request: https://github.com/KarimNasser11/qa-utils-broken/pull/1 - open and NOT merged on purpose, because
+the assignment grades a pull request that another person has reviewed and the merge follows that review.
+
+What is complete:
+- the three root causes diagnosed and fixed in src/ (coupons.ts, bulk.ts, prices.ts), one commit each
+- 9 new tests in tests/bugfix.test.ts, three or more per report, all failing on the starter code
+- three seeded faults recorded in fault-log.md, each with the named assertion that caught it
+- the full suite green after restoring the code: 4 files, 17 tests (evidence/tests-green.png)
+- DEBUG-NOTES.md with the symptom, root cause and fix for each report
+
+What the reviewer supplies: the review of the pull request, and the merge after that review.
